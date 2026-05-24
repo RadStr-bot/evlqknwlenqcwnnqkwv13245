@@ -1,0 +1,17 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/34c754de-82c9-433e-9675-f0a8721d3ae7/7af80c8f-6d03-435b-9ac7-9683bcc85a16",
+  "projectIri": "e5d09a1e-20f4-4237-815f-7aebbf740c21",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://datagov-cz.github.io/cache-slovniku/skos.rdf",
+    "label": {
+      "en": "skos"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
